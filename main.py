@@ -4,7 +4,7 @@
 from pathlib import Path
 
 ENTRY = (
-    "December 31, 2026 — New Year fireworks and the countdown "
+    "December 31, 2026 — midnight fireworks and the countdown "
     "confuse early-warning AI into launching everything."
 )
 
